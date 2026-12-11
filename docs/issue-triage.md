@@ -1,5 +1,5 @@
 <!--
-Maintained and synced from 8fold/repo-skeleton, do not update outside of the 8fold/repo-skeleton repository
+Maintained and synced from 8fold/.github, do not update outside of the 8fold/.github repository
 -->
 
 # Issue Triage Protocol
@@ -38,6 +38,7 @@ Labels route maintainer and agent attention based on qualitative impact (ordered
 
 When auditing the backlog or recommending next steps:
 
+0. **Queue of Record:** If the repository declares a queue of record (a GitHub Project named in its instructions, agent profile, or this document's local adaptation), read its Queue and Watch views first. The audit validates the queue of record — report rank disagreements, stale watch triggers, and unqueued open issues — rather than rebuilding a ranking the queue already holds. Recommend from the queue's head; note any watch item whose trigger has fired. When no queue of record exists, the full procedure below is the audit.
 1. **Pre-filter Ineligible Work:** Exclude `wontfix` issues and issues with active, linked pull requests at the search query level.
     - **Tracking Disposition:** Exclude `tracking` issues from code-implementation queues. Recommend action on a `tracking` issue only when the next increment is explicitly a *scoping, discovery, or architecture definition* task designed to unblock implementation.
 2. **Metadata Sweep:** Query lightweight metadata (`#` ID, title, labels, updated date) for remaining open issues.
